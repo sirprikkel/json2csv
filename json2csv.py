@@ -35,7 +35,7 @@ def main():
         sys.exit(1)
 
     convert(records, args.output)
-    print(f"Klaar: {len(records)} rijen geschreven naar '{args.output}'")
+    print(f"Klaar: {len(records)} rijen → {args.output}")
 
 
 if __name__ == "__main__":

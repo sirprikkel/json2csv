@@ -24,5 +24,13 @@ class TestDetector(unittest.TestCase):
         with self.assertRaises(ValueError):
             detect_and_extract([1, 2, 3])
 
+    def test_scalar_root_raises(self):
+        with self.assertRaises(ValueError):
+            detect_and_extract("hello")
+        with self.assertRaises(ValueError):
+            detect_and_extract(42)
+        with self.assertRaises(ValueError):
+            detect_and_extract(None)
+
 if __name__ == "__main__":
     unittest.main()
